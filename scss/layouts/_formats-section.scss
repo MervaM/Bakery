@@ -1,0 +1,15 @@
+.formats-section__container {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.formats-section__list {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.formats-section__item {
+    flex-basis: calc((100% - 40px) / 3);
+}
+

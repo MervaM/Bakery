@@ -1,0 +1,56 @@
+.input {
+    position: relative;
+
+    &__label {
+        display: block;
+    }
+
+    &__control {
+        padding: 16px 42px;
+        width: 100%;
+        border: 1px solid var(--color-secondary-dark);
+        border-radius: 8px;
+        background-color: transparent;
+
+        &:focus {
+            border-color: var(--color-brand-normal);
+            outline: none;
+        }
+
+        &::placeholder {
+            color: var(--color-secondary-dark);
+            font-size: 16px;
+            line-height: 1.17;
+        }
+
+        &:focus::placeholder {
+            color: var(--color-primary-dark);
+        }   
+    }
+}
+
+
+
+/* .checkbox {
+    position: relative;
+}
+.checkbox-input {
+    appearance: none;
+}
+.checkbox-input:checked + .checkbox-label::before{
+    background-color:green;
+}
+.checkbox-label {
+    padding-left: 12px;
+}
+.checkbox-label::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-top: 5px;
+    content: '';
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--color-secondary-dark);
+    border-radius: 2px;
+} */
