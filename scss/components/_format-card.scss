@@ -9,9 +9,9 @@
     background: linear-gradient(180deg, rgba(49, 38, 26, 0.00) 55.21%, rgba(49, 38, 26, 0.71) 72.92%, #31261A 100%);
     transition: transform 0.3s;
 
-    &:hover {
-        transform: scale(1.05);
-    }
+    // &:hover {
+    //     transform: scale(1.05);
+    // }
 
     &__image {
         position: absolute;
